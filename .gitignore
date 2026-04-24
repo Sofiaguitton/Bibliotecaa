@@ -1,0 +1,45 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+.m2/
+*.log
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+.eclipse/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compilados
+*.class
+
+# Base de datos
+*.myd
+*.myi
+*.mym
+
+# Credenciales
+.env
+config.properties
+local.properties
+
+# Otros
+.git/
+node_modules/
+
+# Proyecto
+*.log
+.classpath
+.project
+.settings/
